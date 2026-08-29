@@ -62,7 +62,7 @@ Diseño y construcción de sistemas embebidos para el control ambiental en la in
 
 *(GitHub generará automáticamente tus estadísticas aquí)*
 
-[![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=juniorsulbaran&show_icons=true&theme=radical)](https://github.com/juniorsulbaran)
+[![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=juniorsulbaran&show_icons=true&theme=radical&exclude_repo=gestion2)](https://github.com/juniorsulbaran)
 
 ---
 
